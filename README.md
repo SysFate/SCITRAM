@@ -12,4 +12,4 @@ For more information and reference consult our publication:
 SCITRAM: Single-cell Integrated transcription regulation modeler
 Ariel Galindo-Albarran ,Maximilien Duvina , Paula Barbao , Alba Rodrigue-Garcia , 
 Sonia Guedan, Christoph Heuser, Luca Gattinoni , Marco Antonio Mendoza-Parra
-
+https://www.biorxiv.org/content/10.64898/2026.09.30.755779v1
