@@ -5,7 +5,7 @@ Herein we introduce SCITRAM, a computational solution able to (i) process multip
 #
 All the aforementioned steps are possible within an intuitive user-friendly environment, making of SCITRAM a unique platform providing a large number of data processing options. Furthermore, SCITRAM distribution is meant to avoid tedious tools/dependencies installations, relying in a direct executable distribution format for both windows and Mac, in addition to the regular Linux distribution.
 #
-Download SCITRAM doing click at the right panel: Releases
+Download SCITRAM either from this main page (Python version), or by the "Releases" panel (right side) where the Windows or MacOS executable versions are available.
 #
 For more information and reference consult our publication:
 
